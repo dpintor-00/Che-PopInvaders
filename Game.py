@@ -172,7 +172,7 @@ class Game(GameWorld):
         else:
             # nivel 5 completado -> pantalla final, accede a método get de Score para mostrar el puntaje alcanzado
             self.state = Game.estado_game_over
-            self.message.mostrar(f"JUEGO COMPLETADO - PUNTAJE TOTAL {Score.get(self.score)}\n[R] Reiniciar [S] Salir", 9999)
+            self.message.mostrar(f"JUEGO COMPLETADO\n PUNTAJE TOTAL {Score.get(self.score)}\n[R] Reiniciar [S] Salir", 9999)
 
     def onUpdate(self, dt):
         # actualiza mensaje temporal
