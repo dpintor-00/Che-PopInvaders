@@ -163,7 +163,7 @@ class Game(GameWorld):
 
     def siguiente_nivel(self):
         # avanza al siguiente nivel o muestra pantalla final
-        if self.level < 7:
+        if self.level < 5:
             self.level += 1
             self.borrar_jugadores()          # evita que al setear el nivel se dupliquen los StarShip
             self.state = Game.estado_inicial
